@@ -1,0 +1,10 @@
+prefix=/usr
+libdir=${prefix}/lib/loongarch64-linux-gnu
+includedir=${prefix}/include
+
+Name: libdrm_gsgpu
+Description: Userspace interface to kernel DRM services for gsgpu
+Version: 2.4.97
+Requires.private: libdrm
+Libs: -L${libdir} -ldrm_gsgpu
+Cflags: -I${includedir} -I${includedir}/libdrm

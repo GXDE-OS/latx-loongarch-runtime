@@ -1,0 +1,10 @@
+Maintainer: gfdgd xi <3025613752@qq.com>
+Installed-Size: 1417016
+Description: latx-loongarch runtime
+Architecture: mips64el
+Version: 1.0.0gxde1
+Priority: optional
+Conflicts: qemu-user-static, qemu-user-binfmt, com.tencent.la.wechat
+Package: latx-loongarch-runtime
+Depends: libc6
+Section: default

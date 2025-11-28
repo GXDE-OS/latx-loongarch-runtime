@@ -1,0 +1,12 @@
+prefix=/usr
+exec_prefix=${prefix}
+libdir=${prefix}/lib/loongarch64-linux-gnu
+includedir=${prefix}/include
+
+Name: spice
+Description: SPICE server library
+Version: 0.14.0
+
+Requires: spice-protocol >= 0.12.13
+Libs: -L${libdir} -lspice-server
+Cflags: -I${includedir}/spice-server

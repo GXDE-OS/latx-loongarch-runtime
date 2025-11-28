@@ -1,0 +1,9 @@
+prefix=/usr
+libdir=${prefix}/lib/loongarch64-linux-gnu
+includedir=${prefix}/include
+
+Name: loongson_crypto
+Description: loongarch-crypt: loongson_crypto
+Version: 0.1.1
+Requires: loongson_crypto
+Cflags: -I${includedir}
